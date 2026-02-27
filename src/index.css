@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* --- TAMBAHKAN DI SINI --- */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #050505;
+  color: white;
+  overflow-x: hidden; /* Tambahan bonus biar tidak ada scroll samping yang aneh */
+}
